@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="Markora.AboutWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Markora"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:imaging="using:Microsoft.UI.Xaml.Media.Imaging"
+    mc:Ignorable="d"
+    Title="Sobre">
+
+    <Grid Padding="24">
+        <StackPanel Spacing="14">
+            <StackPanel Orientation="Horizontal" Spacing="12" VerticalAlignment="Center">
+                <Image Width="44" Height="44">
+                    <Image.Source>
+                        <imaging:SvgImageSource UriSource="ms-appx:///Assets/icons_originals/markora_clean_icon.svg" />
+                    </Image.Source>
+                </Image>
+
+                <StackPanel>
+                    <TextBlock Text="Markora" FontSize="20" FontWeight="SemiBold" />
+                    <TextBlock x:Uid="AboutWindow_Subtitle" Text="Visualizador de Markdown" Opacity="0.75" />
+                </StackPanel>
+            </StackPanel>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <TextBlock x:Uid="AboutWindow_VersionLabel" Grid.Row="0" Grid.Column="0" Text="Versão:" Margin="0,0,12,8" FontWeight="SemiBold" />
+                <TextBlock x:Name="VersionText" Grid.Row="0" Grid.Column="1" Text="-" Margin="0,0,0,8" />
+
+                <TextBlock x:Uid="AboutWindow_DeveloperLabel" Grid.Row="1" Grid.Column="0" Text="Desenvolvedor:" Margin="0,0,12,8" FontWeight="SemiBold" />
+                <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Horizontal" Spacing="6" Margin="0,0,0,8">
+                    <TextBlock Text="Thiago TPC" />
+                    <TextBlock Text="(" />
+                    <HyperlinkButton Content="thiagotpc.com" Tag="https://thiagotpc.com" Click="Link_Click" Padding="0" />
+                    <TextBlock Text=")" />
+                </StackPanel>
+
+                <TextBlock x:Uid="AboutWindow_SourceLabel" Grid.Row="2" Grid.Column="0" Text="Código-fonte:" Margin="0,0,12,8" FontWeight="SemiBold" />
+                <HyperlinkButton Grid.Row="2" Grid.Column="1"
+                                 Content="github.com/thiagotpc/markora-windows-app"
+                                 Tag="https://github.com/thiagotpc/markora-windows-app/"
+                                 Click="Link_Click"
+                                 Padding="0"
+                                 Margin="0,0,0,8" />
+
+                <TextBlock x:Uid="AboutWindow_SupportLabel" Grid.Row="3" Grid.Column="0" Text="Suporte:" Margin="0,0,12,8" FontWeight="SemiBold" />
+                <HyperlinkButton Grid.Row="3" Grid.Column="1"
+                                 x:Uid="AboutWindow_SupportLink"
+                                 Content="Issues (GitHub)"
+                                 Tag="https://github.com/thiagotpc/markora-windows-app/issues"
+                                 Click="Link_Click"
+                                 Padding="0"
+                                 Margin="0,0,0,8" />
+
+                <TextBlock x:Uid="AboutWindow_TermsLabel" Grid.Row="4" Grid.Column="0" Text="Termos:" Margin="0,0,12,8" FontWeight="SemiBold" />
+                <HyperlinkButton Grid.Row="4" Grid.Column="1"
+                                 x:Uid="AboutWindow_TermsLink"
+                                 Content="Termos de Uso"
+                                 Tag="TERMS.md"
+                                 Click="Legal_Click"
+                                 Padding="0"
+                                 Margin="0,0,0,8" />
+
+                <TextBlock x:Uid="AboutWindow_LicenseLabel" Grid.Row="5" Grid.Column="0" Text="Licença:" Margin="0,0,12,0" FontWeight="SemiBold" />
+                <StackPanel Grid.Row="5" Grid.Column="1" Orientation="Horizontal" Spacing="10">
+                    <HyperlinkButton Content="GPLv3" Tag="LICENSE" Click="Legal_Click" Padding="0" />
+                    <HyperlinkButton x:Uid="AboutWindow_PrivacyLink" Content="Privacidade" Tag="PRIVACY.md" Click="Legal_Click" Padding="0" />
+                    <HyperlinkButton x:Uid="AboutWindow_ThirdPartyLink" Content="Third‑party" Tag="THIRD-PARTY-NOTICES.md" Click="Legal_Click" Padding="0" />
+                </StackPanel>
+            </Grid>
+
+            <TextBlock x:Name="CopyrightText" Opacity="0.65" TextWrapping="WrapWholeWords" />
+        </StackPanel>
+    </Grid>
+</Window>

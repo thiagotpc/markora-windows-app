@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <!-- MainWindow - CommandBar -->
+  <data name="MainWindow_OpenLabel.Text" xml:space="preserve">
+    <value>Abrir</value>
+  </data>
+  <data name="MainWindow_BackLabel.Text" xml:space="preserve">
+    <value>Voltar</value>
+  </data>
+  <data name="MainWindow_FolderLabel.Text" xml:space="preserve">
+    <value>Arquivos</value>
+  </data>
+  <data name="MainWindow_TocLabel.Text" xml:space="preserve">
+    <value>TOC</value>
+  </data>
+  <data name="MainWindow_OpenButton.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Abrir (Ctrl+O)</value>
+  </data>
+  <data name="MainWindow_BackButton.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Voltar (Alt+←)</value>
+  </data>
+  <data name="MainWindow_FolderToggleButton.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Arquivos (Ctrl+A)</value>
+  </data>
+  <data name="MainWindow_TocToggleButton.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Sumário / TOC (Ctrl+T)</value>
+  </data>
+  <data name="MainWindow_AboutButton.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Sobre o Markora (F1)</value>
+  </data>
+  <data name="MainWindow_LanguageButton.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+
+  <!-- MainWindow - Panels -->
+  <data name="MainWindow_FolderHeader.Text" xml:space="preserve">
+    <value>Arquivos</value>
+  </data>
+  <data name="MainWindow_FolderEmptyText.Text" xml:space="preserve">
+    <value>Nenhum arquivo Markdown encontrado</value>
+  </data>
+  <data name="MainWindow_FolderEmptyText_OpenFileHint" xml:space="preserve">
+    <value>Abra um arquivo `.md` para listar a pasta</value>
+  </data>
+  <data name="MainWindow_TocHeader.Text" xml:space="preserve">
+    <value>Sumário</value>
+  </data>
+  <data name="MainWindow_TocEmptyText.Text" xml:space="preserve">
+    <value>Não há títulos internos no documento</value>
+  </data>
+
+  <!-- Dialogs / messages -->
+  <data name="Dialogs_OpenFile_Title" xml:space="preserve">
+    <value>Abrir arquivo</value>
+  </data>
+  <data name="Dialogs_OpenFile_Failed" xml:space="preserve">
+    <value>Não foi possível abrir o arquivo selecionado.</value>
+  </data>
+  <data name="Dialogs_DropFailed_Title" xml:space="preserve">
+    <value>Falha ao abrir</value>
+  </data>
+  <data name="Dialogs_DropFailed_Message" xml:space="preserve">
+    <value>Não foi possível abrir o item arrastado.</value>
+  </data>
+  <data name="Dialogs_UnsupportedFile_Title" xml:space="preserve">
+    <value>Arquivo não suportado</value>
+  </data>
+  <data name="Dialogs_UnsupportedFile_Message" xml:space="preserve">
+    <value>Arraste um arquivo `.md` ou `.markdown`.</value>
+  </data>
+  <data name="Dialogs_UnsupportedFolder_Message" xml:space="preserve">
+    <value>Arraste um arquivo `.md` ou `.markdown`. Pastas não são suportadas.</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+
+  <!-- Drag-and-drop -->
+  <data name="DnD_CaptionOpenMarkdown" xml:space="preserve">
+    <value>Abrir arquivo Markdown</value>
+  </data>
+
+  <!-- Window titles -->
+  <data name="MainWindow_Title" xml:space="preserve">
+    <value>Markora</value>
+  </data>
+  <data name="MainWindow_TitleWithFile" xml:space="preserve">
+    <value>Markora — {0}</value>
+  </data>
+
+  <!-- About window -->
+  <data name="AboutWindow_Title" xml:space="preserve">
+    <value>Sobre — Markora</value>
+  </data>
+  <data name="Legal_Terms_Title" xml:space="preserve">
+    <value>Termos de Uso</value>
+  </data>
+  <data name="Legal_License_Title" xml:space="preserve">
+    <value>Licença (GPLv3)</value>
+  </data>
+  <data name="Legal_Privacy_Title" xml:space="preserve">
+    <value>Política de Privacidade</value>
+  </data>
+  <data name="Legal_ThirdParty_Title" xml:space="preserve">
+    <value>Avisos de Terceiros</value>
+  </data>
+  <data name="Legal_Generic_Title" xml:space="preserve">
+    <value>Documento</value>
+  </data>
+  <data name="AboutWindow_Subtitle.Text" xml:space="preserve">
+    <value>Visualizador de Markdown</value>
+  </data>
+  <data name="AboutWindow_VersionLabel.Text" xml:space="preserve">
+    <value>Versão:</value>
+  </data>
+  <data name="AboutWindow_DeveloperLabel.Text" xml:space="preserve">
+    <value>Desenvolvedor:</value>
+  </data>
+  <data name="AboutWindow_SourceLabel.Text" xml:space="preserve">
+    <value>Código-fonte:</value>
+  </data>
+  <data name="AboutWindow_SupportLabel.Text" xml:space="preserve">
+    <value>Suporte:</value>
+  </data>
+  <data name="AboutWindow_SupportLink.Content" xml:space="preserve">
+    <value>Issues (GitHub)</value>
+  </data>
+  <data name="AboutWindow_SponsorLabel.Text" xml:space="preserve">
+    <value>Apoie:</value>
+  </data>
+  <data name="AboutWindow_SponsorLink.Content" xml:space="preserve">
+    <value>PIX</value>
+  </data>
+  <data name="AboutWindow_TermsLabel.Text" xml:space="preserve">
+    <value>Termos:</value>
+  </data>
+  <data name="AboutWindow_TermsLink.Content" xml:space="preserve">
+    <value>Termos de Uso</value>
+  </data>
+  <data name="AboutWindow_LicenseLabel.Text" xml:space="preserve">
+    <value>Licença:</value>
+  </data>
+  <data name="AboutWindow_PrivacyLink.Content" xml:space="preserve">
+    <value>Privacidade</value>
+  </data>
+  <data name="AboutWindow_ThirdPartyLink.Content" xml:space="preserve">
+    <value>Third‑party</value>
+  </data>
+
+  <!-- Legal window -->
+  <data name="LegalWindow_DefaultTitle.Text" xml:space="preserve">
+    <value>Documento</value>
+  </data>
+  <data name="Legal_FileNotFound" xml:space="preserve">
+    <value>Arquivo não encontrado</value>
+  </data>
+  <data name="Legal_CantLoad" xml:space="preserve">
+    <value>Não foi possível carregar</value>
+  </data>
+</root>

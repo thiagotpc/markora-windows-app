@@ -1,0 +1,207 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <RootNamespace>Markora</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x86;x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x86;win-x64;win-arm64</RuntimeIdentifiers>
+    <UseWinUI>true</UseWinUI>
+    <WinUISDKReferences>false</WinUISDKReferences>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Remove="Assets\BadgeLogo.scale-100.png" />
+    <Content Remove="Assets\BadgeLogo.scale-125.png" />
+    <Content Remove="Assets\BadgeLogo.scale-150.png" />
+    <Content Remove="Assets\BadgeLogo.scale-200.png" />
+    <Content Remove="Assets\BadgeLogo.scale-400.png" />
+    <Content Remove="Assets\LargeTile.scale-100.png" />
+    <Content Remove="Assets\LargeTile.scale-125.png" />
+    <Content Remove="Assets\LargeTile.scale-150.png" />
+    <Content Remove="Assets\LargeTile.scale-200.png" />
+    <Content Remove="Assets\LargeTile.scale-400.png" />
+    <Content Remove="Assets\MarkoraMedium.scale-100.png" />
+    <Content Remove="Assets\MarkoraMedium.scale-125.png" />
+    <Content Remove="Assets\MarkoraMedium.scale-150.png" />
+    <Content Remove="Assets\MarkoraMedium.scale-200.png" />
+    <Content Remove="Assets\MarkoraMedium.scale-400.png" />
+    <Content Remove="Assets\MarkoraSquareLogo.altform-lightunplated_targetsize-16.png" />
+    <Content Remove="Assets\MarkoraSquareLogo.altform-lightunplated_targetsize-24.png" />
+    <Content Remove="Assets\MarkoraSquareLogo.altform-lightunplated_targetsize-256.png" />
+    <Content Remove="Assets\MarkoraSquareLogo.altform-lightunplated_targetsize-32.png" />
+    <Content Remove="Assets\MarkoraSquareLogo.altform-lightunplated_targetsize-48.png" />
+    <Content Remove="Assets\MarkoraSquareLogo.altform-unplated_targetsize-16.png" />
+    <Content Remove="Assets\MarkoraSquareLogo.altform-unplated_targetsize-24.png" />
+    <Content Remove="Assets\MarkoraSquareLogo.altform-unplated_targetsize-256.png" />
+    <Content Remove="Assets\MarkoraSquareLogo.altform-unplated_targetsize-32.png" />
+    <Content Remove="Assets\MarkoraSquareLogo.altform-unplated_targetsize-48.png" />
+    <Content Remove="Assets\MarkoraWide.scale-100.png" />
+    <Content Remove="Assets\MarkoraWide.scale-125.png" />
+    <Content Remove="Assets\MarkoraWide.scale-150.png" />
+    <Content Remove="Assets\MarkoraWide.scale-200.png" />
+    <Content Remove="Assets\MarkoraWide.scale-400.png" />
+    <Content Remove="Assets\SmallTile.scale-100.png" />
+    <Content Remove="Assets\SmallTile.scale-125.png" />
+    <Content Remove="Assets\SmallTile.scale-150.png" />
+    <Content Remove="Assets\SmallTile.scale-200.png" />
+    <Content Remove="Assets\SmallTile.scale-400.png" />
+    <Content Remove="Assets\Welcome.lang-en-US.md" />
+    <Content Remove="Assets\Welcome.lang-pt-BR.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="Assets\css\github.css" />
+    <None Remove="Assets\js\highlight.min.js" />
+    <None Remove="Assets\MarkoraSquareLogo.scale-100.png" />
+    <None Remove="Assets\MarkoraSquareLogo.scale-125.png" />
+    <None Remove="Assets\MarkoraSquareLogo.scale-150.png" />
+    <None Remove="Assets\MarkoraSquareLogo.scale-200.png" />
+    <None Remove="Assets\MarkoraSquareLogo.scale-400.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-16.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-16_altform-lightunplated.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-16_altform-unplated.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-24.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-24_altform-lightunplated.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-24_altform-unplated.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-256.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-256_altform-lightunplated.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-256_altform-unplated.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-32.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-32_altform-lightunplated.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-32_altform-unplated.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-48.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-48_altform-lightunplated.png" />
+    <None Remove="Assets\MarkoraSquareLogo.targetsize-48_altform-unplated.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Remove="AboutWindow.xaml" />
+    <Page Remove="LegalWindow.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\SplashScreen.scale-200.png" />
+    <Content Include="Assets\LockScreenLogo.scale-200.png" />
+    <Content Include="Assets\Wide310x150Logo.scale-200.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Manifest Include="$(ApplicationManifest)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="AboutWindow.xaml" />
+    <Page Include="LegalWindow.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="AboutWindow.xaml.cs">
+      <DependentUpon>AboutWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="LegalWindow.xaml.cs">
+      <DependentUpon>LegalWindow.xaml</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <!--
+    Defining the "Msix" ProjectCapability here allows the Single-project MSIX Packaging
+    Tools extension to be activated for this project even if the Windows App SDK Nuget
+    package has not yet been restored.
+  -->
+  <ItemGroup Condition="'$(DisableMsixProjectCapabilityAddedByProject)'!='true' and '$(EnableMsixTooling)'=='true'">
+    <ProjectCapability Include="Msix" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Markdig" Version="0.45.0" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3800.47" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.7705" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.260209005" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Update="Assets\css\github.css">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Update="Assets\icons_originals\icon.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Update="Assets\icons_originals\markora_clean_icon.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Update="Assets\js\highlight.min.js">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Update="Assets\StoreLogo.scale-400.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Welcome.lang-pt-BR.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Welcome.lang-en-US.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="LICENSE">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TERMS.lang-pt-BR.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TERMS.lang-en-US.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="PRIVACY.lang-pt-BR.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="PRIVACY.lang-en-US.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="THIRD-PARTY-NOTICES.lang-pt-BR.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="THIRD-PARTY-NOTICES.lang-en-US.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="AboutWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="LegalWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+  </ItemGroup>
+
+  <!--
+    Defining the "HasPackageAndPublishMenuAddedByProject" property here allows the Solution
+    Explorer "Package and Publish" context menu entry to be enabled for this project even if
+    the Windows App SDK Nuget package has not yet been restored.
+  -->
+  <PropertyGroup Condition="'$(DisableHasPackageAndPublishMenuAddedByProject)'!='true' and '$(EnableMsixTooling)'=='true'">
+    <HasPackageAndPublishMenu>true</HasPackageAndPublishMenu>
+  </PropertyGroup>
+
+  <!-- Publish Properties -->
+  <PropertyGroup>
+    <PublishReadyToRun Condition="'$(Configuration)' == 'Debug'">False</PublishReadyToRun>
+    <PublishReadyToRun Condition="'$(Configuration)' != 'Debug'">True</PublishReadyToRun>
+    <PublishTrimmed Condition="'$(Configuration)' == 'Debug'">False</PublishTrimmed>
+    <PublishTrimmed Condition="'$(Configuration)' != 'Debug'">True</PublishTrimmed>
+    <ApplicationIcon>Assets\icons_originals\icon.ico</ApplicationIcon>
+    <GenerateTemporaryStoreCertificate>True</GenerateTemporaryStoreCertificate>
+    <GenerateAppInstallerFile>False</GenerateAppInstallerFile>
+    <AppxPackageSigningEnabled>False</AppxPackageSigningEnabled>
+    <AppxPackageSigningTimestampDigestAlgorithm>SHA256</AppxPackageSigningTimestampDigestAlgorithm>
+    <AppxAutoIncrementPackageRevision>True</AppxAutoIncrementPackageRevision>
+    <GenerateTestArtifacts>True</GenerateTestArtifacts>
+    <AppxBundle>Never</AppxBundle>
+    <AppxBundlePlatforms>x86|x64</AppxBundlePlatforms>
+    <HoursBetweenUpdateChecks>0</HoursBetweenUpdateChecks>
+  </PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)'=='Release'">
+		<PublishTrimmed>false</PublishTrimmed>
+		<PublishReadyToRun>false</PublishReadyToRun>
+	</PropertyGroup>
+</Project>

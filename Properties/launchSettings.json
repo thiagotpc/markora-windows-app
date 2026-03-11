@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Markora (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Markora (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
